@@ -1,3 +1,4 @@
+# Staging walkthrough: exercise the production Shopify release reminder (MER-1156).
 # Learn more about configuring your app at https://shopify.dev/docs/apps/tools/cli/configuration
 
 client_id = "d99e4a1f81a7a1f75eb7f01bd79e8ea5"
