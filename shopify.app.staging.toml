@@ -1,0 +1,22 @@
+# Learn more about configuring your app at https://shopify.dev/docs/apps/tools/cli/configuration
+
+client_id = "4a719cf70e0a14eee3837f40e8704c1e"
+name = "translate-app-staging"
+application_url = "https://translate-app-bryan.staging.the-meridian.app"
+embedded = true
+
+[webhooks]
+api_version = "2026-07"
+
+[access_scopes]
+# Learn more at https://shopify.dev/docs/apps/tools/cli/configuration#access_scopes
+scopes = "read_locales,read_translations,write_translations"
+optional_scopes = [ ]
+use_legacy_install_flow = false
+
+[auth]
+redirect_urls = [
+  "https://translate-app-bryan.staging.the-meridian.app/auth/callback",
+  "https://translate-app-bryan.staging.the-meridian.app/auth/shopify/callback",
+  "https://translate-app-bryan.staging.the-meridian.app/api/auth/callback"
+]
